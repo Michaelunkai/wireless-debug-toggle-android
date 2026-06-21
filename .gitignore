@@ -1,0 +1,11 @@
+.gradle/
+tools/
+local.properties
+*.iml
+
+build/
+app/build/
+
+window.xml
+wd-toggle.png
+*.log
